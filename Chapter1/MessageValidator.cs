@@ -1,6 +1,6 @@
 public class MessageValidator
 {
-    public bool IsValid(string someMessage)
+    public static bool IsValid(string someMessage)
     {
         if(string.IsNullOrWhiteSpace(someMessage))
         {

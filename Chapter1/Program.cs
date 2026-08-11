@@ -2,10 +2,9 @@
 {
     public static  void Main()
     {
-        MessageValidator mv = new MessageValidator();
         string MyPersonalMessage = "this";
         
-        bool result = mv.IsValid(MyPersonalMessage);
+        bool result = MessageValidator.IsValid(MyPersonalMessage);
         System.Console.WriteLine(result);
 
     }
