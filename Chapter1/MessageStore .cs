@@ -1,17 +1,27 @@
 class MessageStore
 {
+    List<string> messages = new List<string>(){};
     public bool TryAdd(string message)
     {
-        List<string> strings = new List<string>(){};
+        
         bool isValid = MessageValidator.IsValid(message);
 
         if (isValid)
         {
-            strings.Add(message);
+            messages.Add(message);
             return true;
         }
         return false;
     }
 
+    public IReadOnlyList<string> GetAll()
+    {
+            return messages;        
+    }
+
+    public int Count()
+    {
+        return messages.Count;
+    }
 
 }
